@@ -1,10 +1,10 @@
 export const FIREBASE_CONFIG = {
-  apiKey: "REPLACE_WITH_YOUR_API_KEY",
-  authDomain: "REPLACE_WITH_YOUR_PROJECT.firebaseapp.com",
-  projectId: "REPLACE_WITH_YOUR_PROJECT_ID",
-  storageBucket: "REPLACE_WITH_YOUR_PROJECT.appspot.com",
-  messagingSenderId: "REPLACE_WITH_SENDER_ID",
-  appId: "REPLACE_WITH_APP_ID"
+  apiKey: "AIzaSyAu9sre38WtV7bj2IRl3tKpRWUPPW93KJc",
+  authDomain: "eggstradelight-bed33.firebaseapp.com",
+  projectId: "eggstradelight-bed33",
+  storageBucket: "eggstradelight-bed33.firebasestorage.app",
+  messagingSenderId: "78979365158",
+  appId: "1:78979365158:web:ae79ba2fbf5c4c8852e9e7"
 };
 
 export const SUPER_ADMIN_EMAIL = "eggstradelight@gmail.com";
