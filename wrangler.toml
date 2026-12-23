@@ -5,4 +5,4 @@ pages_build_output_dir = "public"
 [[d1_databases]]
 binding = "DB"
 database_name = "eggstra-delight-db"
-database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+database_id = "501e4b48-4739-45a2-80ab-58afa2d88d24"
